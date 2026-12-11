@@ -1,3 +1,59 @@
+# Sectoral Investment Priorities and Workforce Planning
+
+**Singapore six-industry comparison and employment scenarios | Wen Zhang**
+
+Related internship: Tractus Asia, June–August 2025. This public-data supplement was prepared in December 2026; it is not presented as an original 2025 internship deliverable.
+
+## Six-Industry Benchmark: Observed 2023 Statistics
+
+| Manufacturing cluster | Employment | VA per worker (S$000) | VA / output |
+|---|---:|---:|---:|
+| Electronics | 60,406 | 658.2 | 23.9% |
+| Chemicals | 26,165 | 775.3 | 21.3% |
+| Biomedical manufacturing | 26,481 | 565.6 | 39.3% |
+| Precision engineering | 90,727 | 190.8 | 33.4% |
+| Transport engineering | 73,199 | 120.7 | 27.1% |
+| General manufacturing | 86,147 | 88.1 | 28.1% |
+
+Source: MTI Economic Survey of Singapore 2024, Statistical Appendix Table A8.2; underlying EDB data, SSIC 2020. The six clusters total 363,125 workers, S$411.193 billion output and S$108.755 billion value added (VA).
+
+```text
+VA per worker = value added / employment
+VA share of output = value added / output * 100
+```
+
+Chemicals leads in average VA per worker; precision engineering has the largest workforce; biomedical manufacturing leads in VA/output. These measures support different policy objectives and do not identify a single optimal recipient of subsidies. Average ratios do not measure marginal employment creation, supplier spillovers or fiscal returns.
+
+## 2026 Employment Scenarios
+
+![Low, base and high employment scenarios](industry_employment_scenarios.png)
+
+| Manufacturing cluster | Low | Base | High |
+|---|---:|---:|---:|
+| Electronics | 56,094 | 57,956 | 60,200 |
+| Chemicals | 25,497 | 25,819 | 26,290 |
+| Biomedical manufacturing | 25,619 | 26,124 | 26,694 |
+| Precision engineering | 81,042 | 82,013 | 87,139 |
+| Transport engineering | 69,941 | 76,346 | 77,160 |
+| General manufacturing | 77,089 | 77,711 | 81,243 |
+
+Units: persons. These are model-based employment levels, not observed results, additional jobs caused by investment, or official government forecasts. The employment history uses SSIC 2025, 2000–2025; 2025 is preliminary. Its classification vintage is kept separate from the 2023 benchmark.
+
+### Model Evaluation
+
+| Stage | Period | Procedure |
+|---|---|---|
+| Model selection | 2010–2017 | Rolling one-step MAPE comparison: persistence, mean log-growth drift, median log-growth drift |
+| Error calibration | 2018–2024 | Seven log(actual / raw forecast) errors per sector |
+| Retrospective holdout | 2025 | Raw forecast MAPE 1.71%; maximum sector error 5.26% |
+| Scenario calculation | 2026 | Raw forecast multiplied by exp(P10), exp(P50), exp(P90) of calibration errors |
+
+The holdout score evaluates raw forecasts, not P50-adjusted base estimates, and uses revised historical data rather than real-time vintages. Seven calibration errors cannot guarantee future percentile coverage.
+
+[Benchmark calculations](results/benchmark_results.json) · [Forecast results and backtests](results/forecast_analysis.json) · [Python analysis](analyze.py).
+
+---
+
 # Singapore industry benchmarks and employment forecasts
 
 Prepared December 12, 2026. Supplementary public-data analysis; no claim that it is a historical Tractus Asia work product or client-adopted recommendation.
