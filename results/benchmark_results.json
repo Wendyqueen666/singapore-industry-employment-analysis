@@ -1,0 +1,209 @@
+{
+  "prepared": "2026-12-12",
+  "title": "Six-Industry Manufacturing Benchmark: Singapore, 2023",
+  "type": "Observed official statistics and arithmetic derived indicators only",
+  "scope": "Singapore only; six manufacturing clusters; not ASEAN-wide or service sectors",
+  "source": {
+    "url": "https://isomer-user-content.by.gov.sg/1004/18aad920-80ac-4c23-a55b-00a49fbe0de6/SA_AES2024.pdf#page=50",
+    "title": "Economic Survey of Singapore 2024, Statistical Appendix",
+    "table": "A8.2",
+    "PDF_page_1based": 50,
+    "publisher": "Singapore Ministry of Trade and Industry",
+    "underlying_data": "Singapore Economic Development Board",
+    "statistics_year": 2023,
+    "status": "Published 2023 statistics; no preliminary 2024 values used",
+    "classification": "SSIC 2020",
+    "money_basis": "Nominal Singapore dollars",
+    "sha256": "002e9253e0c12ef129679055615d1c36c09d88fe0ecb41d5b2bed796ff3dab0a",
+    "file_bytes": 408396,
+    "extraction": "Six top-level cluster rows; no double-counting of indented subindustries; 10 numeric cells after each label; visually verified PDF and reconciled totals"
+  },
+  "observations": [
+    {
+      "sector": "Electronics",
+      "employment_persons": 60406,
+      "remuneration_SGD_m": 5566.0,
+      "output_SGD_m": 166423.0,
+      "value_added_SGD_m": 39762.0,
+      "published_remuneration_per_worker_SGD000": 92.1,
+      "published_VA_per_worker_SGD000": 658.2
+    },
+    {
+      "sector": "Chemicals",
+      "employment_persons": 26165,
+      "remuneration_SGD_m": 3195.0,
+      "output_SGD_m": 95221.0,
+      "value_added_SGD_m": 20285.0,
+      "published_remuneration_per_worker_SGD000": 122.1,
+      "published_VA_per_worker_SGD000": 775.3
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "employment_persons": 26481,
+      "remuneration_SGD_m": 2595.0,
+      "output_SGD_m": 38138.0,
+      "value_added_SGD_m": 14978.0,
+      "published_remuneration_per_worker_SGD000": 98.0,
+      "published_VA_per_worker_SGD000": 565.6
+    },
+    {
+      "sector": "Precision Engineering",
+      "employment_persons": 90727,
+      "remuneration_SGD_m": 5753.0,
+      "output_SGD_m": 51857.0,
+      "value_added_SGD_m": 17307.0,
+      "published_remuneration_per_worker_SGD000": 63.4,
+      "published_VA_per_worker_SGD000": 190.8
+    },
+    {
+      "sector": "Transport Engineering",
+      "employment_persons": 73199,
+      "remuneration_SGD_m": 4268.0,
+      "output_SGD_m": 32588.0,
+      "value_added_SGD_m": 8833.0,
+      "published_remuneration_per_worker_SGD000": 58.3,
+      "published_VA_per_worker_SGD000": 120.7
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "employment_persons": 86147,
+      "remuneration_SGD_m": 4132.0,
+      "output_SGD_m": 26966.0,
+      "value_added_SGD_m": 7590.0,
+      "published_remuneration_per_worker_SGD000": 48.0,
+      "published_VA_per_worker_SGD000": 88.1
+    }
+  ],
+  "reported_total": {
+    "sector": "TOTAL MANUFACTURING",
+    "employment_persons": 363125,
+    "remuneration_SGD_m": 25508.0,
+    "output_SGD_m": 411193.0,
+    "value_added_SGD_m": 108755.0,
+    "published_remuneration_per_worker_SGD000": 70.2,
+    "published_VA_per_worker_SGD000": 299.5
+  },
+  "benchmark": [
+    {
+      "sector": "Electronics",
+      "employment_persons": 60406,
+      "remuneration_SGD_m": 5566.0,
+      "output_SGD_m": 166423.0,
+      "value_added_SGD_m": 39762.0,
+      "published_remuneration_per_worker_SGD000": 92.1,
+      "published_VA_per_worker_SGD000": 658.2,
+      "value_added_per_worker_SGD": 658245.8696156011,
+      "remuneration_per_worker_SGD": 92143.16458629938,
+      "value_added_output_ratio": 0.23892130294490546,
+      "employment_output_ratio_workers_per_SGD_m": 0.3629666572529037,
+      "employment_share": 0.16635043029259897,
+      "output_share": 0.40473208444696285,
+      "value_added_share": 0.36561077651602225
+    },
+    {
+      "sector": "Chemicals",
+      "employment_persons": 26165,
+      "remuneration_SGD_m": 3195.0,
+      "output_SGD_m": 95221.0,
+      "value_added_SGD_m": 20285.0,
+      "published_remuneration_per_worker_SGD000": 122.1,
+      "published_VA_per_worker_SGD000": 775.3,
+      "value_added_per_worker_SGD": 775272.3103382381,
+      "remuneration_per_worker_SGD": 122109.68851519204,
+      "value_added_output_ratio": 0.21303073901765368,
+      "employment_output_ratio_workers_per_SGD_m": 0.27478182333728907,
+      "employment_share": 0.07205507745266782,
+      "output_share": 0.23157252190577174,
+      "value_added_share": 0.186520159992644
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "employment_persons": 26481,
+      "remuneration_SGD_m": 2595.0,
+      "output_SGD_m": 38138.0,
+      "value_added_SGD_m": 14978.0,
+      "published_remuneration_per_worker_SGD000": 98.0,
+      "published_VA_per_worker_SGD000": 565.6,
+      "value_added_per_worker_SGD": 565613.0810769986,
+      "remuneration_per_worker_SGD": 97994.7887164382,
+      "value_added_output_ratio": 0.39273165871309457,
+      "employment_output_ratio_workers_per_SGD_m": 0.6943468456657402,
+      "employment_share": 0.07292530120481927,
+      "output_share": 0.0927496333838368,
+      "value_added_share": 0.13772240356765206
+    },
+    {
+      "sector": "Precision Engineering",
+      "employment_persons": 90727,
+      "remuneration_SGD_m": 5753.0,
+      "output_SGD_m": 51857.0,
+      "value_added_SGD_m": 17307.0,
+      "published_remuneration_per_worker_SGD000": 63.4,
+      "published_VA_per_worker_SGD000": 190.8,
+      "value_added_per_worker_SGD": 190759.09045818774,
+      "remuneration_per_worker_SGD": 63410.010250531814,
+      "value_added_output_ratio": 0.33374472105983766,
+      "employment_output_ratio_workers_per_SGD_m": 1.7495612935572826,
+      "employment_share": 0.24985060240963855,
+      "output_share": 0.12611352819722127,
+      "value_added_share": 0.15913751091903822
+    },
+    {
+      "sector": "Transport Engineering",
+      "employment_persons": 73199,
+      "remuneration_SGD_m": 4268.0,
+      "output_SGD_m": 32588.0,
+      "value_added_SGD_m": 8833.0,
+      "published_remuneration_per_worker_SGD000": 58.3,
+      "published_VA_per_worker_SGD000": 120.7,
+      "value_added_per_worker_SGD": 120671.04741868058,
+      "remuneration_per_worker_SGD": 58306.8074700474,
+      "value_added_output_ratio": 0.2710506935068123,
+      "employment_output_ratio_workers_per_SGD_m": 2.246194918374862,
+      "employment_share": 0.20158072289156626,
+      "output_share": 0.07925232190236702,
+      "value_added_share": 0.08121925428715922
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "employment_persons": 86147,
+      "remuneration_SGD_m": 4132.0,
+      "output_SGD_m": 26966.0,
+      "value_added_SGD_m": 7590.0,
+      "published_remuneration_per_worker_SGD000": 48.0,
+      "published_VA_per_worker_SGD000": 88.1,
+      "value_added_per_worker_SGD": 88105.21550373199,
+      "remuneration_per_worker_SGD": 47964.52575249283,
+      "value_added_output_ratio": 0.28146554921011646,
+      "employment_output_ratio_workers_per_SGD_m": 3.1946525254023586,
+      "employment_share": 0.23723786574870911,
+      "output_share": 0.06557991016384034,
+      "value_added_share": 0.06978989471748426
+    }
+  ],
+  "findings": {
+    "highest_value_added_per_worker": "Chemicals",
+    "highest_VA_output_ratio": "Biomedical Manufacturing",
+    "highest_employment_output_ratio": "General Manufacturing Industries",
+    "largest_employment": "Precision Engineering",
+    "electronics_output_share": 0.40473208444696285,
+    "electronics_VA_share": 0.36561077651602225,
+    "chemicals_to_general_VA_per_worker_ratio": 8.799391794296206,
+    "precision_plus_general_employment_share": 0.48708846815834766
+  },
+  "checks": {
+    "employment_persons_sum_minus_official_total": 0,
+    "remuneration_SGD_m_sum_minus_official_total": 1.0,
+    "output_SGD_m_sum_minus_official_total": 0.0,
+    "value_added_SGD_m_sum_minus_official_total": 0.0,
+    "per_worker_values_reconcile_with_published_rounding": true,
+    "shares_sum_to_one": true,
+    "employment_weighted_productivity_matches_total": true,
+    "output_weighted_VA_ratio_matches_total": true,
+    "all_checks_passed": true
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "pymupdf": "1.26.6"
+  }
+}

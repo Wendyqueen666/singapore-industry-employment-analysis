@@ -1,0 +1,661 @@
+{
+  "prepared": "2026-12-12",
+  "source": {
+    "URL": "https://data.gov.sg/datasets/d_bccdf7ae697389c5a7e8c3f9005a852a/view",
+    "table": "SingStat M355151, Principal Statistics of Manufacturing by Industry Cluster - Employment, Annual",
+    "source": "Singapore Economic Development Board, via SingStat/data.gov.sg",
+    "last_updated": "2026-11-19",
+    "classification": "SSIC 2025",
+    "years": "2000-2025",
+    "preliminary_year": 2025,
+    "extraction": "Browser-rendered official data explorer, three pages. Saved numeric rows in original descending-year order. Six cluster rows and published total. No original downloadable CSV could be retrieved by API; saved UI extraction, not original CSV.",
+    "extract_sha256": "63b5f608faef67bc4d8c56375ec505568083f0d12b40127667f7d3a974479dca"
+  },
+  "scope": "Singapore, six manufacturing clusters; forecasting all reported employment, not resident-only jobs",
+  "model_selection": [
+    {
+      "sector": "Electronics",
+      "method": "Persistence",
+      "selection_2010_2017_MAPE": 0.03569268747396944,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Electronics",
+      "method": "Mean log growth",
+      "selection_2010_2017_MAPE": 0.02855607301312874,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Electronics",
+      "method": "Median log growth",
+      "selection_2010_2017_MAPE": 0.03065799182938924,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Chemicals",
+      "method": "Persistence",
+      "selection_2010_2017_MAPE": 0.018270927079190914,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Chemicals",
+      "method": "Mean log growth",
+      "selection_2010_2017_MAPE": 0.020183704391115456,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Chemicals",
+      "method": "Median log growth",
+      "selection_2010_2017_MAPE": 0.018983703789754454,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "method": "Persistence",
+      "selection_2010_2017_MAPE": 0.0707909976175805,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "method": "Mean log growth",
+      "selection_2010_2017_MAPE": 0.02548396760777977,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "method": "Median log growth",
+      "selection_2010_2017_MAPE": 0.0277106537270779,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Precision Engineering",
+      "method": "Persistence",
+      "selection_2010_2017_MAPE": 0.018292206993980643,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Precision Engineering",
+      "method": "Mean log growth",
+      "selection_2010_2017_MAPE": 0.019998045449056496,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Precision Engineering",
+      "method": "Median log growth",
+      "selection_2010_2017_MAPE": 0.020600787256896434,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Transport Engineering",
+      "method": "Persistence",
+      "selection_2010_2017_MAPE": 0.05559549996537089,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Transport Engineering",
+      "method": "Mean log growth",
+      "selection_2010_2017_MAPE": 0.12026472469134492,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "Transport Engineering",
+      "method": "Median log growth",
+      "selection_2010_2017_MAPE": 0.10330683579005423,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "method": "Persistence",
+      "selection_2010_2017_MAPE": 0.019995158155959415,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "method": "Mean log growth",
+      "selection_2010_2017_MAPE": 0.023695693185070893,
+      "N_selection_years": 8
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "method": "Median log growth",
+      "selection_2010_2017_MAPE": 0.024197465576017502,
+      "N_selection_years": 8
+    }
+  ],
+  "backtest_2018_2024": [
+    {
+      "sector": "Electronics",
+      "year": 2018,
+      "method": "Mean log growth",
+      "predicted": 62626.868238864256,
+      "observed": 64200,
+      "log_error": 0.02480881957834357,
+      "absolute_percentage_error": 0.024503609986538076
+    },
+    {
+      "sector": "Electronics",
+      "year": 2019,
+      "method": "Mean log growth",
+      "predicted": 62029.152666059235,
+      "observed": 63036,
+      "log_error": 0.016101512934852468,
+      "absolute_percentage_error": 0.01597257652675875
+    },
+    {
+      "sector": "Electronics",
+      "year": 2020,
+      "method": "Mean log growth",
+      "predicted": 61712.18368288635,
+      "observed": 62210,
+      "log_error": 0.00803438061218126,
+      "absolute_percentage_error": 0.008002191241177424
+    },
+    {
+      "sector": "Electronics",
+      "year": 2021,
+      "method": "Mean log growth",
+      "predicted": 60518.941813449244,
+      "observed": 58683,
+      "log_error": -0.030806327148305484,
+      "absolute_percentage_error": 0.03128575249133896
+    },
+    {
+      "sector": "Electronics",
+      "year": 2022,
+      "method": "Mean log growth",
+      "predicted": 56842.68326510805,
+      "observed": 61442,
+      "log_error": 0.07780613093999025,
+      "absolute_percentage_error": 0.07485623408892862
+    },
+    {
+      "sector": "Electronics",
+      "year": 2023,
+      "method": "Mean log growth",
+      "predicted": 59952.10654970117,
+      "observed": 60406,
+      "log_error": 0.0075424184555410705,
+      "absolute_percentage_error": 0.007514045795100268
+    },
+    {
+      "sector": "Electronics",
+      "year": 2024,
+      "method": "Mean log growth",
+      "predicted": 59286.34404807509,
+      "observed": 58082,
+      "log_error": -0.020523188431250165,
+      "absolute_percentage_error": 0.020735237217642075
+    },
+    {
+      "sector": "Chemicals",
+      "year": 2018,
+      "method": "Persistence",
+      "predicted": 25661.0,
+      "observed": 25645,
+      "log_error": -0.0006237087482432553,
+      "absolute_percentage_error": 0.0006239032949892767
+    },
+    {
+      "sector": "Chemicals",
+      "year": 2019,
+      "method": "Persistence",
+      "predicted": 25645.0,
+      "observed": 25776,
+      "log_error": 0.005095205593386821,
+      "absolute_percentage_error": 0.005082247051520794
+    },
+    {
+      "sector": "Chemicals",
+      "year": 2020,
+      "method": "Persistence",
+      "predicted": 25776.0,
+      "observed": 26088,
+      "log_error": 0.012031612052399407,
+      "absolute_percentage_error": 0.011959521619135235
+    },
+    {
+      "sector": "Chemicals",
+      "year": 2021,
+      "method": "Persistence",
+      "predicted": 26088.0,
+      "observed": 25630,
+      "log_error": -0.017711898111038214,
+      "absolute_percentage_error": 0.017869683964104564
+    },
+    {
+      "sector": "Chemicals",
+      "year": 2022,
+      "method": "Persistence",
+      "predicted": 25630.0,
+      "observed": 25503,
+      "log_error": -0.004967448072648258,
+      "absolute_percentage_error": 0.004979806297298357
+    },
+    {
+      "sector": "Chemicals",
+      "year": 2023,
+      "method": "Persistence",
+      "predicted": 25503.0,
+      "observed": 26165,
+      "log_error": 0.025626547520839562,
+      "absolute_percentage_error": 0.025300974584368432
+    },
+    {
+      "sector": "Chemicals",
+      "year": 2024,
+      "method": "Persistence",
+      "predicted": 26165.0,
+      "observed": 25901,
+      "log_error": -0.010141061825417425,
+      "absolute_percentage_error": 0.010192656654183237
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "year": 2018,
+      "method": "Mean log growth",
+      "predicted": 23976.03032106441,
+      "observed": 23059,
+      "log_error": -0.03899844588970202,
+      "absolute_percentage_error": 0.03976886773339732
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "year": 2019,
+      "method": "Mean log growth",
+      "predicted": 24653.436662303662,
+      "observed": 24488,
+      "log_error": -0.006733107476785839,
+      "absolute_percentage_error": 0.006755825804625211
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "year": 2020,
+      "method": "Mean log growth",
+      "predicted": 26210.69095410495,
+      "observed": 25285,
+      "log_error": -0.03595604468805244,
+      "absolute_percentage_error": 0.03661028096123986
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "year": 2021,
+      "method": "Mean log growth",
+      "predicted": 27026.82476354518,
+      "observed": 24987,
+      "log_error": -0.0784741929397678,
+      "absolute_percentage_error": 0.08163544097111221
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "year": 2022,
+      "method": "Mean log growth",
+      "predicted": 26288.36841821776,
+      "observed": 25781,
+      "log_error": -0.01948878937025528,
+      "absolute_percentage_error": 0.019679935542366873
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "year": 2023,
+      "method": "Mean log growth",
+      "predicted": 27054.245609810674,
+      "observed": 26481,
+      "log_error": -0.021416452422236578,
+      "absolute_percentage_error": 0.021647430603476986
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "year": 2024,
+      "method": "Mean log growth",
+      "predicted": 27723.27236748653,
+      "observed": 26632,
+      "log_error": -0.0401587178566616,
+      "absolute_percentage_error": 0.04097598255807037
+    },
+    {
+      "sector": "Precision Engineering",
+      "year": 2018,
+      "method": "Persistence",
+      "predicted": 94754.0,
+      "observed": 97287,
+      "log_error": 0.02638131343561186,
+      "absolute_percentage_error": 0.026036366626579092
+    },
+    {
+      "sector": "Precision Engineering",
+      "year": 2019,
+      "method": "Persistence",
+      "predicted": 97287.0,
+      "observed": 94153,
+      "log_error": -0.032744254223653756,
+      "absolute_percentage_error": 0.033286246853525644
+    },
+    {
+      "sector": "Precision Engineering",
+      "year": 2020,
+      "method": "Persistence",
+      "predicted": 94153.0,
+      "observed": 90911,
+      "log_error": -0.03504011267897782,
+      "absolute_percentage_error": 0.03566125111372661
+    },
+    {
+      "sector": "Precision Engineering",
+      "year": 2021,
+      "method": "Persistence",
+      "predicted": 90911.0,
+      "observed": 87256,
+      "log_error": -0.041034679336827834,
+      "absolute_percentage_error": 0.041888236912074814
+    },
+    {
+      "sector": "Precision Engineering",
+      "year": 2022,
+      "method": "Persistence",
+      "predicted": 87256.0,
+      "observed": 89924,
+      "log_error": 0.030118542515321083,
+      "absolute_percentage_error": 0.029669498687780793
+    },
+    {
+      "sector": "Precision Engineering",
+      "year": 2023,
+      "method": "Persistence",
+      "predicted": 89924.0,
+      "observed": 90727,
+      "log_error": 0.008890128354788503,
+      "absolute_percentage_error": 0.008850728008200425
+    },
+    {
+      "sector": "Precision Engineering",
+      "year": 2024,
+      "method": "Persistence",
+      "predicted": 90727.0,
+      "observed": 86295,
+      "log_error": -0.05008333851318491,
+      "absolute_percentage_error": 0.05135871139695231
+    },
+    {
+      "sector": "Transport Engineering",
+      "year": 2018,
+      "method": "Persistence",
+      "predicted": 85939.0,
+      "observed": 82618,
+      "log_error": -0.039410167792146775,
+      "absolute_percentage_error": 0.040197051489990074
+    },
+    {
+      "sector": "Transport Engineering",
+      "year": 2019,
+      "method": "Persistence",
+      "predicted": 82618.0,
+      "observed": 83600,
+      "log_error": 0.011815945628786389,
+      "absolute_percentage_error": 0.011746411483253588
+    },
+    {
+      "sector": "Transport Engineering",
+      "year": 2020,
+      "method": "Persistence",
+      "predicted": 83600.0,
+      "observed": 79945,
+      "log_error": -0.044704621853272244,
+      "absolute_percentage_error": 0.04571893176558884
+    },
+    {
+      "sector": "Transport Engineering",
+      "year": 2021,
+      "method": "Persistence",
+      "predicted": 79945.0,
+      "observed": 70731,
+      "log_error": -0.12245494901712636,
+      "absolute_percentage_error": 0.13026819923371646
+    },
+    {
+      "sector": "Transport Engineering",
+      "year": 2022,
+      "method": "Persistence",
+      "predicted": 70731.0,
+      "observed": 71760,
+      "log_error": 0.01444326853028343,
+      "absolute_percentage_error": 0.014339464882943144
+    },
+    {
+      "sector": "Transport Engineering",
+      "year": 2023,
+      "method": "Persistence",
+      "predicted": 71760.0,
+      "observed": 73199,
+      "log_error": 0.019854541921224253,
+      "absolute_percentage_error": 0.01965873850735666
+    },
+    {
+      "sector": "Transport Engineering",
+      "year": 2024,
+      "method": "Persistence",
+      "predicted": 73199.0,
+      "observed": 75148,
+      "log_error": 0.02627774273328755,
+      "absolute_percentage_error": 0.025935487305051366
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "year": 2018,
+      "method": "Persistence",
+      "predicted": 89365.0,
+      "observed": 86094,
+      "log_error": -0.03728938404801738,
+      "absolute_percentage_error": 0.037993356099147446
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "year": 2019,
+      "method": "Persistence",
+      "predicted": 86094.0,
+      "observed": 85826,
+      "log_error": -0.00311773170178654,
+      "absolute_percentage_error": 0.0031225968820637103
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "year": 2020,
+      "method": "Persistence",
+      "predicted": 85826.0,
+      "observed": 83065,
+      "log_error": -0.03269855705409594,
+      "absolute_percentage_error": 0.03323902967555529
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "year": 2021,
+      "method": "Persistence",
+      "predicted": 83065.0,
+      "observed": 80617,
+      "log_error": -0.029913888451813794,
+      "absolute_percentage_error": 0.030365803738665542
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "year": 2022,
+      "method": "Persistence",
+      "predicted": 80617.0,
+      "observed": 80826,
+      "log_error": 0.0025891505578576005,
+      "absolute_percentage_error": 0.0025858015984955335
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "year": 2023,
+      "method": "Persistence",
+      "predicted": 80826.0,
+      "observed": 83492,
+      "log_error": 0.032452122939174134,
+      "absolute_percentage_error": 0.031931202989507974
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "year": 2024,
+      "method": "Persistence",
+      "predicted": 83492.0,
+      "observed": 80303,
+      "log_error": -0.03894383872843411,
+      "absolute_percentage_error": 0.03971209045739262
+    }
+  ],
+  "forecast_results": [
+    {
+      "sector": "Electronics",
+      "selected_method": "Mean log growth",
+      "selection_MAPE": 0.02855607301312874,
+      "calibration_MAPE_2018_2024": 0.026124235335354882,
+      "calibration_N": 7,
+      "log_error_quantiles_P10_P50_P90": [
+        -0.024636443918072293,
+        0.00803438061218126,
+        0.046007744123002264
+      ],
+      "observed_2024": 58082,
+      "observed_2025_preliminary": 58407,
+      "holdout_2025_point_forecast": 57092.8318938174,
+      "holdout_2025_P10": 55703.45249994733,
+      "holdout_2025_P50": 57553.38508786765,
+      "holdout_2025_P90": 59780.9062739811,
+      "holdout_2025_absolute_percentage_error": 0.02250018159094975,
+      "holdout_2025_inside_low_high": true,
+      "forecast_2026_uncalibrated_point": 57492.707917391155,
+      "forecast_2026_low": 56093.59736307892,
+      "forecast_2026_base": 57956.486808499554,
+      "forecast_2026_high": 60199.60946829687
+    },
+    {
+      "sector": "Chemicals",
+      "selected_method": "Persistence",
+      "selection_MAPE": 0.018270927079190914,
+      "calibration_MAPE_2018_2024": 0.010858399066514271,
+      "calibration_N": 7,
+      "log_error_quantiles_P10_P50_P90": [
+        -0.01316939633966574,
+        -0.0006237087482432553,
+        0.017469586239775473
+      ],
+      "observed_2024": 25901,
+      "observed_2025_preliminary": 25835,
+      "holdout_2025_point_forecast": 25901.0,
+      "holdout_2025_P10": 25562.135682166885,
+      "holdout_2025_P50": 25884.85035657223,
+      "holdout_2025_P90": 26357.455186214313,
+      "holdout_2025_absolute_percentage_error": 0.0025546738920069673,
+      "holdout_2025_inside_low_high": true,
+      "forecast_2026_uncalibrated_point": 25835.0,
+      "forecast_2026_low": 25496.999164077894,
+      "forecast_2026_base": 25818.891508514866,
+      "forecast_2026_high": 26290.292063466535
+    },
+    {
+      "sector": "Biomedical Manufacturing",
+      "selected_method": "Mean log growth",
+      "selection_MAPE": 0.02548396760777977,
+      "calibration_MAPE_2018_2024": 0.0352962520248984,
+      "calibration_N": 7,
+      "log_error_quantiles_P10_P50_P90": [
+        -0.05548490788990408,
+        -0.03595604468805244,
+        -0.014386516612867498
+      ],
+      "observed_2024": 26632,
+      "observed_2025_preliminary": 26259,
+      "holdout_2025_point_forecast": 27640.447314823323,
+      "holdout_2025_P10": 26148.590133875256,
+      "holdout_2025_P50": 26664.261219937518,
+      "holdout_2025_P90": 27245.644289882974,
+      "holdout_2025_absolute_percentage_error": 0.05260852716490814,
+      "holdout_2025_inside_low_high": true,
+      "forecast_2026_uncalibrated_point": 27080.521397239798,
+      "forecast_2026_low": 25618.88548917605,
+      "forecast_2026_base": 26124.110376493914,
+      "forecast_2026_high": 26693.71608823677
+    },
+    {
+      "sector": "Precision Engineering",
+      "selected_method": "Persistence",
+      "selection_MAPE": 0.018292206993980643,
+      "calibration_MAPE_2018_2024": 0.0323930056569771,
+      "calibration_N": 7,
+      "log_error_quantiles_P10_P50_P90": [
+        -0.04465414300737067,
+        -0.032744254223653756,
+        0.027876205067495552
+      ],
+      "observed_2024": 86295,
+      "observed_2025_preliminary": 84743,
+      "holdout_2025_point_forecast": 86295.0,
+      "holdout_2025_P10": 82526.34007136706,
+      "holdout_2025_P50": 83515.09590181628,
+      "holdout_2025_P90": 88734.42003564397,
+      "holdout_2025_absolute_percentage_error": 0.018314197042823596,
+      "holdout_2025_inside_low_high": true,
+      "forecast_2026_uncalibrated_point": 84743.0,
+      "forecast_2026_low": 81042.11873999488,
+      "forecast_2026_base": 82013.09197528962,
+      "forecast_2026_high": 87138.54750658297
+    },
+    {
+      "sector": "Transport Engineering",
+      "selected_method": "Persistence",
+      "selection_MAPE": 0.05559549996537089,
+      "calibration_MAPE_2018_2024": 0.04112346923827145,
+      "calibration_N": 7,
+      "log_error_quantiles_P10_P50_P90": [
+        -0.07580475271881389,
+        0.011815945628786389,
+        0.022423822246049573
+      ],
+      "observed_2024": 75148,
+      "observed_2025_preliminary": 75449,
+      "holdout_2025_point_forecast": 75148.0,
+      "holdout_2025_P10": 69661.98427583306,
+      "holdout_2025_P50": 76041.21135829964,
+      "holdout_2025_P90": 76852.14066093387,
+      "holdout_2025_absolute_percentage_error": 0.003989449827035481,
+      "holdout_2025_inside_low_high": true,
+      "forecast_2026_uncalibrated_point": 75449.0,
+      "forecast_2026_low": 69941.01042778688,
+      "forecast_2026_base": 76345.78905323295,
+      "forecast_2026_high": 77159.966475845
+    },
+    {
+      "sector": "General Manufacturing Industries",
+      "selected_method": "Persistence",
+      "selection_MAPE": 0.019995158155959415,
+      "calibration_MAPE_2018_2024": 0.02556426877726116,
+      "calibration_N": 7,
+      "log_error_quantiles_P10_P50_P90": [
+        -0.03795116592018407,
+        -0.029913888451813794,
+        0.014534339510384225
+      ],
+      "observed_2024": 80303,
+      "observed_2025_preliminary": 80071,
+      "holdout_2025_point_forecast": 80303.0,
+      "holdout_2025_P10": 77312.51268561657,
+      "holdout_2025_P50": 77936.39861554204,
+      "holdout_2025_P90": 81478.67419324137,
+      "holdout_2025_absolute_percentage_error": 0.002897428532177692,
+      "holdout_2025_inside_low_high": true,
+      "forecast_2026_uncalibrated_point": 80071.0,
+      "forecast_2026_low": 77089.15237600096,
+      "forecast_2026_base": 77711.23586348041,
+      "forecast_2026_high": 81243.27760266776
+    }
+  ],
+  "checks": {
+    "all_26_years_cluster_sums_match_official_total": true,
+    "all_series_positive_complete": true,
+    "forecast_has_no_target_year_leakage": true,
+    "all_low_base_high_ordered": true,
+    "all_passed": true
+  },
+  "mean_holdout_2025_APE": 0.01714407634165027,
+  "holdout_2025_low_high_count": 6,
+  "limits": "Retrospective tests use the 2026 revised statistical vintage, not unrevised real-time releases. Seven calibration errors per sector only. Quantiles are empirical reference scenarios, not guaranteed predictive coverage or observed outcomes. 2026 forecasts use 2025 preliminary input; no policy impact or new jobs forecast is identified."
+}

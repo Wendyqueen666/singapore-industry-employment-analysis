@@ -1,0 +1,11 @@
+{
+  "employment_persons_sum_minus_official_total": 0,
+  "remuneration_SGD_m_sum_minus_official_total": 1.0,
+  "output_SGD_m_sum_minus_official_total": 0.0,
+  "value_added_SGD_m_sum_minus_official_total": 0.0,
+  "per_worker_values_reconcile_with_published_rounding": true,
+  "shares_sum_to_one": true,
+  "employment_weighted_productivity_matches_total": true,
+  "output_weighted_VA_ratio_matches_total": true,
+  "all_checks_passed": true
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "sector": "Electronics",
+    "method": "Persistence",
+    "selection_2010_2017_MAPE": 0.03569268747396944,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Electronics",
+    "method": "Mean log growth",
+    "selection_2010_2017_MAPE": 0.02855607301312874,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Electronics",
+    "method": "Median log growth",
+    "selection_2010_2017_MAPE": 0.03065799182938924,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Chemicals",
+    "method": "Persistence",
+    "selection_2010_2017_MAPE": 0.018270927079190914,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Chemicals",
+    "method": "Mean log growth",
+    "selection_2010_2017_MAPE": 0.020183704391115456,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Chemicals",
+    "method": "Median log growth",
+    "selection_2010_2017_MAPE": 0.018983703789754454,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Biomedical Manufacturing",
+    "method": "Persistence",
+    "selection_2010_2017_MAPE": 0.0707909976175805,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Biomedical Manufacturing",
+    "method": "Mean log growth",
+    "selection_2010_2017_MAPE": 0.02548396760777977,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Biomedical Manufacturing",
+    "method": "Median log growth",
+    "selection_2010_2017_MAPE": 0.0277106537270779,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Precision Engineering",
+    "method": "Persistence",
+    "selection_2010_2017_MAPE": 0.018292206993980643,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Precision Engineering",
+    "method": "Mean log growth",
+    "selection_2010_2017_MAPE": 0.019998045449056496,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Precision Engineering",
+    "method": "Median log growth",
+    "selection_2010_2017_MAPE": 0.020600787256896434,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Transport Engineering",
+    "method": "Persistence",
+    "selection_2010_2017_MAPE": 0.05559549996537089,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Transport Engineering",
+    "method": "Mean log growth",
+    "selection_2010_2017_MAPE": 0.12026472469134492,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "Transport Engineering",
+    "method": "Median log growth",
+    "selection_2010_2017_MAPE": 0.10330683579005423,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "General Manufacturing Industries",
+    "method": "Persistence",
+    "selection_2010_2017_MAPE": 0.019995158155959415,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "General Manufacturing Industries",
+    "method": "Mean log growth",
+    "selection_2010_2017_MAPE": 0.023695693185070893,
+    "N_selection_years": 8
+  },
+  {
+    "sector": "General Manufacturing Industries",
+    "method": "Median log growth",
+    "selection_2010_2017_MAPE": 0.024197465576017502,
+    "N_selection_years": 8
+  }
+]

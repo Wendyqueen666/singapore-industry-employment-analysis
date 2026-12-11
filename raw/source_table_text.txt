@@ -1,0 +1,298 @@
+ 
+Employment
+Remuneration
+Total Output
+Value Added
+Remuneration 
+Per Worker
+Value Added
+Per Worker
+No.
+%
+$ M
+%
+$ M
+%
+$ M
+%
+  Electronics
+60,406
+16.6
+5,566
+21.8
+166,423
+40.5
+39,762
+36.6
+92.1
+658.2
+    Semiconductors
+35,386
+9.7
+3,759
+14.7
+125,984
+30.6
+32,474
+29.9
+106.2
+917.7
+    Computer Peripherals & Data Storage
+10,532
+2.9
+708
+2.8
+13,165
+3.2
+2,242
+2.1
+67.3
+212.8
+    Infocomms & Consumer Electronics
+8,210
+2.3
+632
+2.5
+23,670
+5.8
+3,991
+3.7
+76.9
+486.1
+   Other Electronic Modules & Components
+6,278
+1.7
+467
+1.8
+3,604
+0.9
+1,055
+1.0
+74.3
+168.0
+  Chemicals
+26,165
+7.2
+3,195
+12.5
+95,221
+23.2
+20,285
+18.7
+122.1
+775.3
+    Petroleum
+4,279
+1.2
+827
+3.2
+43,158
+10.5
+9,517
+8.8
+193.2
+2,224.2
+    Petrochemicals
+5,364
+1.5
+677
+2.7
+30,189
+7.3
+3,160
+2.9
+126.2
+589.2
+    Specialty Chemicals
+9,890
+2.7
+1,011
+4.0
+15,460
+3.8
+4,737
+4.4
+102.3
+479.0
+    Others
+6,632
+1.8
+679
+2.7
+6,413
+1.6
+2,870
+2.6
+102.4
+432.8
+  Biomedical Manufacturing
+26,481
+7.3
+2,595
+10.2
+38,138
+9.3
+14,978
+13.8
+98.0
+565.6
+    Pharmaceuticals
+9,518
+2.6
+1,265
+5.0
+18,718
+4.6
+8,767
+8.1
+132.9
+921.1
+    Medical Technology
+16,963
+4.7
+1,330
+5.2
+19,420
+4.7
+6,212
+5.7
+78.4
+366.2
+  Precision Engineering
+90,727
+25.0
+5,753
+22.6
+51,857
+12.6
+17,307
+15.9
+63.4
+190.8
+    Machinery & Systems
+48,634
+13.4
+3,546
+13.9
+40,937
+10.0
+13,647
+12.5
+72.9
+280.6
+    Precision Modules & Components
+42,093
+11.6
+2,207
+8.7
+10,921
+2.7
+3,660
+3.4
+52.4
+87.0
+  Transport Engineering
+73,199
+20.2
+4,268
+16.7
+32,588
+7.9
+8,833
+8.1
+58.3
+120.7
+    Marine & Offshore Engineering
+47,025
+13.0
+2,020
+7.9
+14,257
+3.5
+3,174
+2.9
+43.0
+67.5
+    Aerospace
+20,818
+5.7
+1,867
+7.3
+15,586
+3.8
+4,846
+4.5
+89.7
+232.8
+    Land
+5,356
+1.5
+381
+1.5
+2,745
+0.7
+814
+0.7
+71.2
+151.9
+   General Manufacturing Industries
+86,147
+23.7
+4,132
+16.2
+26,966
+6.6
+7,590
+7.0
+48.0
+88.1
+    Food, Beverages & Tobacco
+33,329
+9.2
+1,686
+6.6
+12,626
+3.1
+4,067
+3.7
+50.6
+122.0
+    Printing
+9,829
+2.7
+577
+2.3
+1,200
+0.3
+490
+0.5
+58.7
+49.8
+    Miscellaneous industries
+42,989
+11.8
+1,869
+7.3
+13,140
+3.2
+3,033
+2.8
+43.5
+70.6
+  TOTAL MANUFACTURING
+363,125
+100.0
+25,508
+100.0
+411,193
+100.0
+108,755
+100.0
+70.2
+299.5
+Notes:  1  Refers to all manufacturing establishments.
+Source: Economic Development Board
+            2  The industries are classified according to SSIC 2020.
+            3  Figures may not add up due to rounding.
+$'000
+PRINCIPAL STATISTICS OF MANUFACTURING BY INDUSTRY CLUSTER, 2023 [TABLE A8.2]

@@ -1,0 +1,56 @@
+[
+  {
+    "sector": "Electronics",
+    "employment_persons": 60406,
+    "remuneration_SGD_m": 5566.0,
+    "output_SGD_m": 166423.0,
+    "value_added_SGD_m": 39762.0,
+    "published_remuneration_per_worker_SGD000": 92.1,
+    "published_VA_per_worker_SGD000": 658.2
+  },
+  {
+    "sector": "Chemicals",
+    "employment_persons": 26165,
+    "remuneration_SGD_m": 3195.0,
+    "output_SGD_m": 95221.0,
+    "value_added_SGD_m": 20285.0,
+    "published_remuneration_per_worker_SGD000": 122.1,
+    "published_VA_per_worker_SGD000": 775.3
+  },
+  {
+    "sector": "Biomedical Manufacturing",
+    "employment_persons": 26481,
+    "remuneration_SGD_m": 2595.0,
+    "output_SGD_m": 38138.0,
+    "value_added_SGD_m": 14978.0,
+    "published_remuneration_per_worker_SGD000": 98.0,
+    "published_VA_per_worker_SGD000": 565.6
+  },
+  {
+    "sector": "Precision Engineering",
+    "employment_persons": 90727,
+    "remuneration_SGD_m": 5753.0,
+    "output_SGD_m": 51857.0,
+    "value_added_SGD_m": 17307.0,
+    "published_remuneration_per_worker_SGD000": 63.4,
+    "published_VA_per_worker_SGD000": 190.8
+  },
+  {
+    "sector": "Transport Engineering",
+    "employment_persons": 73199,
+    "remuneration_SGD_m": 4268.0,
+    "output_SGD_m": 32588.0,
+    "value_added_SGD_m": 8833.0,
+    "published_remuneration_per_worker_SGD000": 58.3,
+    "published_VA_per_worker_SGD000": 120.7
+  },
+  {
+    "sector": "General Manufacturing Industries",
+    "employment_persons": 86147,
+    "remuneration_SGD_m": 4132.0,
+    "output_SGD_m": 26966.0,
+    "value_added_SGD_m": 7590.0,
+    "published_remuneration_per_worker_SGD000": 48.0,
+    "published_VA_per_worker_SGD000": 88.1
+  }
+]
